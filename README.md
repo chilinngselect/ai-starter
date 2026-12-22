@@ -1,4 +1,4 @@
-# Cowork Template
+# AI Starter
 
 Leila Leung's folder structure and rule set that turns Claude Code into a long-term work partner, not a chat that forgets everything between sessions.
 
